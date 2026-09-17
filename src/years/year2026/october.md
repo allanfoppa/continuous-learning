@@ -4,30 +4,23 @@ title: October
 permalink: /2026/october/
 ---
 
-> Understanding frontend development patterns and architecture to become a more complete full-stack developer.
+> Leveraging AI models and autonomous coding agents to implement, test, and refactor software.
 
-## Focus: Frontend Architecture & Design Patterns
+## Focus: AI-Driven Development (AIDD) & Agentic Workflows
 
 ### Topics to Explore
 
-- React.js
-- Modern JavaScript/TypeScript
-- Component Design Patterns (Container/Presentational, Compound Components)
-- Atomic Design methodology
-- CSS Architectures (BEM, SMACSS)
-- State Management patterns (Zustand)
-- Frontend architecture (Feature-Sliced Design)
-- API consumption & HTTP clients best pratices
+- AI Coding Tools & Agents (Cursor, Claude Code, GitHub Copilot, Aider)
+- Spec-to-Code Pipelines (feeding SDD specs directly into AI agents)
+- Automated Test Generation & Refactoring with AI
+- Code Review and Quality Control (detecting AI hallucinations and anti-patterns)
 
 ### Hands-on Exploration
 
-- Build a frontend application consuming backend APIs
-- Apply Atomic Design to component structure (atoms, molecules, organisms)
-- Implement BEM or SMACSS for maintainable CSS
-- Use Container/Presentational pattern for separation of concerns
-- Manage application state with proper patterns
-- Handle authentication flow (JWT) from frontend
-- Apply responsive design principles
+- Implement the backend module specified in September using AI agents exclusively driven by your specs
+- Generate comprehensive test suites (Unit and E2E) using AI validation
+- Perform automated refactoring and security checks on generated code
+- Measure productivity gains and document edge cases where AI required manual intervention
 
 ### Project link:
 

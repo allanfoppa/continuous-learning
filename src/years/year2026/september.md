@@ -4,28 +4,22 @@ title: September
 permalink: /2026/september/
 ---
 
-> Monitoring and understanding your application in production environments.
+> Designing software through structured specifications and clear context definition before writing code.
 
-## Focus: Observability & Monitoring
+## Focus: Spec-Driven Development (SDD) & Context Engineering
 
 ### Topics to Explore
 
-- Logging (structured logging, log levels)
-- Metrics & Monitoring (Prometheus, Grafana)
-- Distributed Tracing (OpenTelemetry basics)
-- Health checks & Status endpoints
-- Error tracking (Sentry or similar)
-- Application Performance Monitoring (APM)
+- Spec-First Mindset (defining requirements, contracts, and architecture beforehand)
+- Technical Specs formats (OpenAPI/Swagger, Markdown specs, ADRs)
+- Context Engineering for LLMs (`.cursorrules`, `CLAUDE.md`, system prompts)
+- Domain-Driven Design (DDD) light specs for AI consumption
 
 ### Hands-on Exploration
 
-- Implement structured logging in my backend application
-- Set up metrics collection and visualization
-- Create dashboards for key application metrics
-- Implement distributed tracing for request flows
-- Set up alerts for critical errors and performance issues
-- Monitor a deployed application
-- Debug in production
+- Write a complete OpenAPI spec and system architecture document for a new module
+- Create project-level guidelines (`.cursorrules` / `CLAUDE.md`) defining code standards and architecture limits
+- Validate specs using schema linters before generating any implementation
 
 ### Project link:
 

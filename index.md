@@ -19,9 +19,9 @@ months:
   - name: august
     topic: CI/CD & DevOps
   - name: september
-    topic: Monitoring
+    topic: Spec-Driven Development (SDD) & Context Engineering
   - name: october
-    topic: Frontend
+    topic: AI-Driven Development (AIDD) & Agentic Workflows
   - name: november
     topic: Revision
   - name: december
@@ -40,4 +40,6 @@ Welcome to my structured learning path for 2026! This repository tracks my progr
 
 ## About This Journey
 
-This learning path is designed to build a solid foundation in the areas covered by my studies and to apply the knowledge gained during the "Payment Methods Workshop with a focus on Open Finance" at the Eldorado Research Institute.
+Recently, SDD (Spec-Driven Development) and AIDD (AI-Driven Development) have been in high demand across active projects, prompting a realignment of this learning path.
+
+This roadmap is designed to build a solid foundation in my core areas of study while applying the practical knowledge gained during the "Payment Methods Workshop with a focus on Open Finance" at the Eldorado Research Institute.

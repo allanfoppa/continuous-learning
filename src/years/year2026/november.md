@@ -18,8 +18,8 @@ permalink: /2026/november/
 - Review MCP integration (Jun)
 - Review Backend development (Jul)
 - Review CI/CD pipelines (Aug)
-- Review Observability (Sep)
-- Review Frontend patterns (Oct)
+- Review Spec-Driven Development (SDD) & Context Engineering (Sep)
+- Review AI-Driven Development (AIDD) & Agentic Workflows (Oct)
 
 ### Hands-on Exploration
 
