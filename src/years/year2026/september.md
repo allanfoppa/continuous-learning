@@ -21,6 +21,6 @@ permalink: /2026/september/
 - Create project-level guidelines (`.cursorrules` / `CLAUDE.md`) defining code standards and architecture limits
 - Validate specs using schema linters before generating any implementation
 
-### Project link:
+### Course link:
 
 - [Spec Driven Development: designing deterministic AI Systems](https://www.udemy.com/course/spec-driven-development-designing-deterministic-ai-systems/?couponCode=MT261207G1){:target="_blank" rel="noopener noreferrer"}
