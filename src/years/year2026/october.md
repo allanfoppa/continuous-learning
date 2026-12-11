@@ -22,6 +22,6 @@ permalink: /2026/october/
 - Perform automated refactoring and security checks on generated code
 - Measure productivity gains and document edge cases where AI required manual intervention
 
-### Project link:
+### Note:
 
-- [Link to project will be added]
+In October, I did not create or study anything in these subjects, as I needed to focus on my job.
