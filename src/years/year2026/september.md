@@ -23,4 +23,4 @@ permalink: /2026/september/
 
 ### Project link:
 
-- [Link to project will be added]
+- [Spec Driven Development: designing deterministic AI Systems](https://www.udemy.com/course/spec-driven-development-designing-deterministic-ai-systems/?couponCode=MT261207G1){:target="_blank" rel="noopener noreferrer"}
