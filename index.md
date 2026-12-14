@@ -1,45 +1,23 @@
 ---
 layout: home
 title: Home
-months:
-  - name: january
-    topic: OOP & Clean Code
-  - name: february
-    topic: Clean Architecture & Dependency Injection
-  - name: march
-    topic: Design Patterns
-  - name: april
-    topic: Testing & Quality Assurance with AI
-  - name: may
-    topic: Distributed Systems & Database Fundamentals
-  - name: june
-    topic: AI Integration & MCP
-  - name: july
-    topic: Backend Framework (NestJS) & Web APIs
-  - name: august
-    topic: CI/CD & DevOps
-  - name: september
-    topic: Spec-Driven Development (SDD) & Context Engineering
-  - name: october
-    topic: AI-Driven Development (AIDD) & Agentic Workflows
-  - name: november
-    topic: Revision
-  - name: december
-    topic: 2027 Planning
 ---
 
-Welcome to my structured learning path for 2026! This repository tracks my progress through backend development, software architecture, and best practices.
+Welcome to my continuous learning archive. Choose a year to explore the learning path and monthly progress.
 
-## 2026 Learning Path
+## Learning Years
 
-### Monthly Focus Areas
-
-{% for month in page.months -%}
-- **[{{ month.name | capitalize }}]({{ "/2026/" | append: month.name | append: "/" | relative_url }})** - {{ month.topic }}
-{% endfor %}
+<nav style="display: flex; flex-wrap: wrap; gap: 1rem; margin: 1.5rem 0;">
+  <a href="{{ '/2026/' | relative_url }}" style="display: inline-block; padding: 1rem 1.5rem; border: 1px solid #2a7ae2; border-radius: 6px; text-decoration: none;">
+    <strong>2026</strong>
+  </a>
+  <a href="{{ '/2027/' | relative_url }}" style="display: inline-block; padding: 1rem 1.5rem; border: 1px solid #2a7ae2; border-radius: 6px; text-decoration: none;">
+    <strong>2027</strong>
+  </a>
+</nav>
 
 ## About This Journey
 
-Recently, SDD (Spec-Driven Development) and AIDD (AI-Driven Development) have been in high demand across active projects, prompting a realignment of this learning path.
+In 2026, I focused on software foundations, architecture, AI-assisted development, and practical backend systems. That experience provides the base for 2027.
 
-This roadmap is designed to build a solid foundation in my core areas of study while applying the practical knowledge gained during the "Payment Methods Workshop with a focus on Open Finance" at the Eldorado Research Institute.
+The 2027 roadmap moves beyond using AI in development to building complete AI engineering systems. The year covers LLMs, prompting, MCP, RAG, context engineering, agents, evals, observability, fine-tuning, production deployment, security, and a personal AI engineering platform as the capstone.

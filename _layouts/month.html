@@ -13,7 +13,9 @@ layout: default
 </article>
 
 {% assign months = "january,february,march,april,may,june,july,august,september,october,november,december" | split: "," %}
-{% assign current_month = page.permalink | remove: "/2026/" | remove: "/" %}
+{% assign permalink_parts = page.permalink | split: "/" %}
+{% assign current_year = permalink_parts[1] %}
+{% assign current_month = permalink_parts[2] %}
 {% assign current_index = nil %}
 
 {% for month in months %}
@@ -26,17 +28,23 @@ layout: default
 {% if current_index %}
   <hr style="margin: 2rem 0; border: 0; border-top: 1px solid #e0e0e0;">
 
+  <nav style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 1rem;">
+    <a href="{{ '/2026/' | relative_url }}">2026</a>
+    <strong>{{ current_year }}</strong>
+    <a href="{{ '/2027/' | relative_url }}">2027</a>
+  </nav>
+
   <nav class="month-navigation" style="display: flex; justify-content: space-between; align-items: center; padding: 1rem 0;">
     <div class="nav-previous">
       {% if current_index > 0 %}
         {% assign prev_index = current_index | minus: 1 %}
         {% assign prev_month = months[prev_index] %}
-        <a href="{{ '/2026/' | append: prev_month | append: '/' | relative_url }}" style="text-decoration: none;">
+        <a href="{{ '/' | append: current_year | append: '/' | append: prev_month | append: '/' | relative_url }}" style="text-decoration: none;">
           ← <strong>{{ prev_month | capitalize }}</strong>
         </a>
       {% else %}
-        <a href="{{ '/' | relative_url }}" style="text-decoration: none;">
-          ← <strong>Home</strong>
+        <a href="{{ '/' | append: current_year | append: '/' | relative_url }}" style="text-decoration: none;">
+          ← <strong>{{ current_year }}</strong>
         </a>
       {% endif %}
     </div>
@@ -45,11 +53,11 @@ layout: default
       {% if current_index < 11 %}
         {% assign next_index = current_index | plus: 1 %}
         {% assign next_month = months[next_index] %}
-        <a href="{{ '/2026/' | append: next_month | append: '/' | relative_url }}" style="text-decoration: none;">
+        <a href="{{ '/' | append: current_year | append: '/' | append: next_month | append: '/' | relative_url }}" style="text-decoration: none;">
           <strong>{{ next_month | capitalize }}</strong> →
         </a>
       {% else %}
-        <span style="color: #999;">End of 2026</span>
+        <span style="color: #999;">End of {{ current_year }}</span>
       {% endif %}
     </div>
   </nav>

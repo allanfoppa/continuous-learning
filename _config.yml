@@ -1,5 +1,5 @@
 title: Continuous Learning Journey
-description: My 2026 learning path covering OOP, Architecture, Design Patterns, and Backend Development
+description: My continuous learning path covering architecture, AI, backend development, and software engineering
 baseurl: "/continuous-learning"
 url: "https://allanfoppa.github.io"
 author: Allan Foppa
@@ -20,6 +20,7 @@ plugins:
 header_pages:
   - index.md
   - 2026/index.md
+  - 2027/index.md
 
 markdown: kramdown
 highlighter: rouge
@@ -28,6 +29,9 @@ collections:
   year2026:
     output: true
     permalink: /2026/:name/
+  year2027:
+    output: true
+    permalink: /2027/:name/
 
 sass:
   quiet_deps: true
@@ -37,6 +41,11 @@ defaults:
   - scope:
       path: ""
       type: "year2026"
+    values:
+      layout: "month"
+  - scope:
+      path: ""
+      type: "year2027"
     values:
       layout: "month"
 
